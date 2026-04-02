@@ -1,5 +1,5 @@
 [project]
-name = "consumindo-api-chatgpt"
+name = "consumindo-api-gemini"
 version = "0.1.0"
 description = ""
 authors = [
