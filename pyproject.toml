@@ -1,0 +1,19 @@
+[project]
+name = "consumindo-api-chatgpt"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "MateusFran",email = "mateus.francsilva@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "openai (>=1.0)",
+    "pandas (>=3.0.2,<4.0.0)",
+    "google-generativeai (>=0.8.6,<0.9.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
